@@ -1,11 +1,9 @@
 {
-  "date": "2026-11-28",
-  "topic": "Java OOP: Inheritance and Method Overriding",
-  "slug": "java-oop-inheritance-and-method-overriding",
+  "date": "2026-11-29",
+  "topic": "Java OOP: Interfaces and Abstract Classes",
+  "slug": "java-oop-interfaces-and-abstract-classes",
   "target": 3,
   "done": [
-    "main",
-    "tests",
-    "notes"
+    "main"
   ]
 }
