@@ -4,6 +4,7 @@
   "slug": "java-oop-interfaces-and-abstract-classes",
   "target": 3,
   "done": [
-    "main"
+    "main",
+    "tests"
   ]
 }
