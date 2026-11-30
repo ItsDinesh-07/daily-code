@@ -1,11 +1,9 @@
 {
-  "date": "2026-11-29",
-  "topic": "Java OOP: Interfaces and Abstract Classes",
-  "slug": "java-oop-interfaces-and-abstract-classes",
-  "target": 3,
+  "date": "2026-11-30",
+  "topic": "Java OOP: Encapsulation and Access Modifiers",
+  "slug": "java-oop-encapsulation-and-access-modifiers",
+  "target": 2,
   "done": [
-    "main",
-    "tests",
-    "notes"
+    "main"
   ]
 }
