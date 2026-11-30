@@ -4,6 +4,7 @@
   "slug": "java-oop-encapsulation-and-access-modifiers",
   "target": 2,
   "done": [
-    "main"
+    "main",
+    "tests"
   ]
 }
