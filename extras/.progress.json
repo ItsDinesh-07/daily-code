@@ -4,6 +4,7 @@
   "slug": "java-oop-polymorphism-in-action",
   "target": 3,
   "done": [
-    "main"
+    "main",
+    "tests"
   ]
 }
