@@ -4,6 +4,19 @@
 
 | Date | Topic | Resource | Link |
 | :--- | :--- | :--- | :--- |
+| `2026-12-02` | Java ArrayList vs. LinkedList Performance | Practice Questions | [View Resource](practice/2026-12-02-java-collections-arraylist-vs-linkedlist-performan-practice.md) |
+| `2026-12-02` | Java ArrayList vs. LinkedList Performance | Notes & Interview Tips | [View Resource](notes/2026-12-02-java-collections-arraylist-vs-linkedlist-performan-notes.md) |
+| `2026-12-01` | Java OOP: Polymorphism in Action | Practice Questions | [View Resource](practice/2026-12-01-java-oop-polymorphism-in-action-practice.md) |
+| `2026-12-01` | Java OOP: Polymorphism in Action | Notes & Interview Tips | [View Resource](notes/2026-12-01-java-oop-polymorphism-in-action-notes.md) |
+| `2026-11-30` | Java OOP: Encapsulation and Access Modifiers | Practice Questions | [View Resource](practice/2026-11-30-java-oop-encapsulation-and-access-modifiers-practice.md) |
+| `2026-11-29` | Java OOP: Interfaces and Abstract Classes | Practice Questions | [View Resource](practice/2026-11-29-java-oop-interfaces-and-abstract-classes-practice.md) |
+| `2026-11-29` | Java OOP: Interfaces and Abstract Classes | Notes & Interview Tips | [View Resource](notes/2026-11-29-java-oop-interfaces-and-abstract-classes-notes.md) |
+| `2026-11-28` | Java Inheritance and Method Overriding | Practice Questions | [View Resource](practice/2026-11-28-java-oop-inheritance-and-method-overriding-practice.md) |
+| `2026-11-28` | Java Inheritance and Method Overriding | Notes & Interview Tips | [View Resource](notes/2026-11-28-java-oop-inheritance-and-method-overriding-notes.md) |
+| `2026-11-27` | CSS Grid Auto-Fit Responsive Layout | Practice Questions | [View Resource](practice/2026-11-27-css-layouts-css-grid-auto-fit-and-responsive-layou-practice.md) |
+| `2026-11-25` | Git: Stashing Changes and Branch Switching | Practice Questions | [View Resource](practice/2026-11-25-git-stashing-changes-and-branch-switching-practice.md) |
+| `2026-11-22` | Quick Sort Partitioning (Lomuto Scheme) | Practice Questions | [View Resource](practice/2026-11-22-dsa-quick-sort-partitioning-algorithm-practice.md) |
+| `2026-11-22` | Quick Sort Partitioning (Lomuto Scheme) | Notes & Interview Tips | [View Resource](notes/2026-11-22-dsa-quick-sort-partitioning-algorithm-notes.md) |
 | `2026-11-20` | House Robber Problem (Dynamic Programming) | Practice Questions | [View Resource](practice/2026-11-20-dsa-dynamic-programming-house-robber-problem-practice.md) |
 | `2026-11-20` | House Robber Problem (Dynamic Programming) | Notes & Interview Tips | [View Resource](notes/2026-11-20-dsa-dynamic-programming-house-robber-problem-notes.md) |
 | `2026-11-19` | Climbing Stairs (Dynamic Programming) | Practice Questions | [View Resource](practice/2026-11-19-dsa-dynamic-programming-climbing-stairs-problem-practice.md) |
