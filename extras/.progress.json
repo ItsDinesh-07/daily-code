@@ -4,6 +4,7 @@
   "slug": "java-collections-arraylist-vs-linkedlist-performan",
   "target": 4,
   "done": [
-    "main"
+    "main",
+    "tests"
   ]
 }

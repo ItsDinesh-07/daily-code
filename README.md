@@ -32,7 +32,7 @@
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
-| `2026-12-02` | Java ArrayList vs. LinkedList Performance | [View Code Snippet](daily/2026-12-02-java-collections-arraylist-vs-linkedlist-performan.md) |
+| `2026-12-02` | Java ArrayList vs. LinkedList Performance | [Code](daily/2026-12-02-java-collections-arraylist-vs-linkedlist-performan.md) · [Practice](extras/practice/2026-12-02-java-collections-arraylist-vs-linkedlist-performan-practice.md) |
 | `2026-12-01` | Java OOP: Polymorphism in Action | [Code](daily/2026-12-01-java-oop-polymorphism-in-action.md) · [Practice](extras/practice/2026-12-01-java-oop-polymorphism-in-action-practice.md) · [Notes](extras/notes/2026-12-01-java-oop-polymorphism-in-action-notes.md) |
 | `2026-11-30` | Java OOP: Encapsulation and Access Modifiers | [Code](daily/2026-11-30-java-oop-encapsulation-and-access-modifiers.md) · [Practice](extras/practice/2026-11-30-java-oop-encapsulation-and-access-modifiers-practice.md) |
 | `2026-11-29` | Java OOP: Interfaces and Abstract Classes | [Code](daily/2026-11-29-java-oop-interfaces-and-abstract-classes.md) · [Practice](extras/practice/2026-11-29-java-oop-interfaces-and-abstract-classes-practice.md) · [Notes](extras/notes/2026-11-29-java-oop-interfaces-and-abstract-classes-notes.md) |
