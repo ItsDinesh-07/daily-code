@@ -4,6 +4,7 @@
   "slug": "java-collections-priorityqueue-and-min-heap",
   "target": 2,
   "done": [
-    "main"
+    "main",
+    "tests"
   ]
 }
