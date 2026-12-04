@@ -1,10 +1,9 @@
 {
-  "date": "2026-12-03",
-  "topic": "Java Collections: HashMap Internal Mechanics and Usage",
-  "slug": "java-collections-hashmap-internal-mechanics-and-us",
+  "date": "2026-12-04",
+  "topic": "Java Collections: PriorityQueue and Min-Heap",
+  "slug": "java-collections-priorityqueue-and-min-heap",
   "target": 2,
   "done": [
-    "main",
-    "tests"
+    "main"
   ]
 }
