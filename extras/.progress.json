@@ -1,10 +1,9 @@
 {
-  "date": "2026-12-04",
-  "topic": "Java Collections: PriorityQueue and Min-Heap",
-  "slug": "java-collections-priorityqueue-and-min-heap",
-  "target": 2,
+  "date": "2026-12-05",
+  "topic": "Java Collections: HashSet and Custom Equals/HashCode",
+  "slug": "java-collections-hashset-and-custom-equals-hashcod",
+  "target": 3,
   "done": [
-    "main",
-    "tests"
+    "main"
   ]
 }
