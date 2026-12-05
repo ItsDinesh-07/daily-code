@@ -4,6 +4,7 @@
   "slug": "java-collections-hashset-and-custom-equals-hashcod",
   "target": 3,
   "done": [
-    "main"
+    "main",
+    "tests"
   ]
 }
