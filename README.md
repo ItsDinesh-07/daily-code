@@ -32,7 +32,7 @@
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
-| `2026-12-05` | Java HashSet with Custom equals() and hashCode() | [Code](daily/2026-12-05-java-collections-hashset-and-custom-equals-hashcod.md) · [Practice](extras/practice/2026-12-05-java-collections-hashset-and-custom-equals-hashcod-practice.md) |
+| `2026-12-05` | Java HashSet with Custom equals() and hashCode() | [Code](daily/2026-12-05-java-collections-hashset-and-custom-equals-hashcod.md) · [Practice](extras/practice/2026-12-05-java-collections-hashset-and-custom-equals-hashcod-practice.md) · [Notes](extras/notes/2026-12-05-java-collections-hashset-and-custom-equals-hashcod-notes.md) |
 | `2026-12-04` | Java PriorityQueue and Min-Heap | [Code](daily/2026-12-04-java-collections-priorityqueue-and-min-heap.md) · [Practice](extras/practice/2026-12-04-java-collections-priorityqueue-and-min-heap-practice.md) |
 | `2026-12-03` | Java HashMap: Internal Mechanics and Usage | [Code](daily/2026-12-03-java-collections-hashmap-internal-mechanics-and-us.md) · [Practice](extras/practice/2026-12-03-java-collections-hashmap-internal-mechanics-and-us-practice.md) |
 | `2026-12-02` | Java ArrayList vs. LinkedList Performance | [Code](daily/2026-12-02-java-collections-arraylist-vs-linkedlist-performan.md) · [Practice](extras/practice/2026-12-02-java-collections-arraylist-vs-linkedlist-performan-practice.md) · [Notes](extras/notes/2026-12-02-java-collections-arraylist-vs-linkedlist-performan-notes.md) |
