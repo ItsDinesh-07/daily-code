@@ -4,6 +4,7 @@
   "slug": "spring-boot-restful-controller-with-restcontroller",
   "target": 3,
   "done": [
-    "main"
+    "main",
+    "tests"
   ]
 }
