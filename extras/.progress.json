@@ -1,11 +1,9 @@
 {
-  "date": "2026-12-06",
-  "topic": "Spring Boot: RESTful Controller with @RestController",
-  "slug": "spring-boot-restful-controller-with-restcontroller",
+  "date": "2026-12-07",
+  "topic": "Spring Boot: Dependency Injection using Constructor Injection",
+  "slug": "spring-boot-dependency-injection-using-constructor",
   "target": 3,
   "done": [
-    "main",
-    "tests",
-    "notes"
+    "main"
   ]
 }

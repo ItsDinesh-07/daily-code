@@ -26,12 +26,13 @@
 
 ---
 
-## 📚 Daily Code Index (Total: 69)
+## 📚 Daily Code Index (Total: 70)
 
 > 💡 **Companion Practice & Notes:** Check the [📚 Extras Index](extras/INDEX.md) for practice questions and interview tips.
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
+| `2026-12-07` | Spring Boot Constructor Injection Example | [View Code Snippet](daily/2026-12-07-spring-boot-dependency-injection-using-constructor.md) |
 | `2026-12-06` | Spring Boot RESTful Controller with @RestController | [Code](daily/2026-12-06-spring-boot-restful-controller-with-restcontroller.md) · [Practice](extras/practice/2026-12-06-spring-boot-restful-controller-with-restcontroller-practice.md) · [Notes](extras/notes/2026-12-06-spring-boot-restful-controller-with-restcontroller-notes.md) |
 | `2026-12-05` | Java HashSet with Custom equals() and hashCode() | [Code](daily/2026-12-05-java-collections-hashset-and-custom-equals-hashcod.md) · [Practice](extras/practice/2026-12-05-java-collections-hashset-and-custom-equals-hashcod-practice.md) · [Notes](extras/notes/2026-12-05-java-collections-hashset-and-custom-equals-hashcod-notes.md) |
 | `2026-12-04` | Java PriorityQueue and Min-Heap | [Code](daily/2026-12-04-java-collections-priorityqueue-and-min-heap.md) · [Practice](extras/practice/2026-12-04-java-collections-priorityqueue-and-min-heap-practice.md) |
