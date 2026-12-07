@@ -4,6 +4,7 @@
   "slug": "spring-boot-dependency-injection-using-constructor",
   "target": 3,
   "done": [
-    "main"
+    "main",
+    "tests"
   ]
 }
