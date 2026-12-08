@@ -4,6 +4,7 @@
   "slug": "spring-boot-service-layer-and-business-logic-separ",
   "target": 3,
   "done": [
-    "main"
+    "main",
+    "tests"
   ]
 }
