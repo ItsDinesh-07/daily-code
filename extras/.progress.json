@@ -1,11 +1,9 @@
 {
-  "date": "2026-12-08",
-  "topic": "Spring Boot: Service Layer and Business Logic Separation",
-  "slug": "spring-boot-service-layer-and-business-logic-separ",
-  "target": 3,
+  "date": "2026-12-09",
+  "topic": "Spring Boot: Exception Handling with @ControllerAdvice",
+  "slug": "spring-boot-exception-handling-with-controlleradvi",
+  "target": 1,
   "done": [
-    "main",
-    "tests",
-    "notes"
+    "main"
   ]
 }

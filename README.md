@@ -26,12 +26,13 @@
 
 ---
 
-## 📚 Daily Code Index (Total: 71)
+## 📚 Daily Code Index (Total: 72)
 
 > 💡 **Companion Practice & Notes:** Check the [📚 Extras Index](extras/INDEX.md) for practice questions and interview tips.
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
+| `2026-12-09` | Spring Boot Exception Handling with @ControllerAdvice | [View Code Snippet](daily/2026-12-09-spring-boot-exception-handling-with-controlleradvi.md) |
 | `2026-12-08` | Spring Boot Service Layer Pattern | [Code](daily/2026-12-08-spring-boot-service-layer-and-business-logic-separ.md) · [Practice](extras/practice/2026-12-08-spring-boot-service-layer-and-business-logic-separ-practice.md) · [Notes](extras/notes/2026-12-08-spring-boot-service-layer-and-business-logic-separ-notes.md) |
 | `2026-12-07` | Spring Boot Constructor Injection Example | [Code](daily/2026-12-07-spring-boot-dependency-injection-using-constructor.md) · [Practice](extras/practice/2026-12-07-spring-boot-dependency-injection-using-constructor-practice.md) · [Notes](extras/notes/2026-12-07-spring-boot-dependency-injection-using-constructor-notes.md) |
 | `2026-12-06` | Spring Boot RESTful Controller with @RestController | [Code](daily/2026-12-06-spring-boot-restful-controller-with-restcontroller.md) · [Practice](extras/practice/2026-12-06-spring-boot-restful-controller-with-restcontroller-practice.md) · [Notes](extras/notes/2026-12-06-spring-boot-restful-controller-with-restcontroller-notes.md) |
