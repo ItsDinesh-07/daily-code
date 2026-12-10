@@ -4,6 +4,18 @@
 
 | Date | Topic | Resource | Link |
 | :--- | :--- | :--- | :--- |
+| `2026-12-10` | Spring Boot Data Validation with @Valid | Practice Questions | [View Resource](practice/2026-12-10-spring-boot-data-validation-with-valid-practice.md) |
+| `2026-12-10` | Spring Boot Data Validation with @Valid | Notes & Interview Tips | [View Resource](notes/2026-12-10-spring-boot-data-validation-with-valid-notes.md) |
+| `2026-12-08` | Spring Boot Service Layer Pattern | Practice Questions | [View Resource](practice/2026-12-08-spring-boot-service-layer-and-business-logic-separ-practice.md) |
+| `2026-12-08` | Spring Boot Service Layer Pattern | Notes & Interview Tips | [View Resource](notes/2026-12-08-spring-boot-service-layer-and-business-logic-separ-notes.md) |
+| `2026-12-07` | Spring Boot Constructor Injection Example | Practice Questions | [View Resource](practice/2026-12-07-spring-boot-dependency-injection-using-constructor-practice.md) |
+| `2026-12-07` | Spring Boot Constructor Injection Example | Notes & Interview Tips | [View Resource](notes/2026-12-07-spring-boot-dependency-injection-using-constructor-notes.md) |
+| `2026-12-06` | Spring Boot RESTful Controller with @RestController | Practice Questions | [View Resource](practice/2026-12-06-spring-boot-restful-controller-with-restcontroller-practice.md) |
+| `2026-12-06` | Spring Boot RESTful Controller with @RestController | Notes & Interview Tips | [View Resource](notes/2026-12-06-spring-boot-restful-controller-with-restcontroller-notes.md) |
+| `2026-12-05` | Java HashSet with Custom equals() and hashCode() | Practice Questions | [View Resource](practice/2026-12-05-java-collections-hashset-and-custom-equals-hashcod-practice.md) |
+| `2026-12-05` | Java HashSet with Custom equals() and hashCode() | Notes & Interview Tips | [View Resource](notes/2026-12-05-java-collections-hashset-and-custom-equals-hashcod-notes.md) |
+| `2026-12-04` | Java PriorityQueue and Min-Heap | Practice Questions | [View Resource](practice/2026-12-04-java-collections-priorityqueue-and-min-heap-practice.md) |
+| `2026-12-03` | Java HashMap: Internal Mechanics and Usage | Practice Questions | [View Resource](practice/2026-12-03-java-collections-hashmap-internal-mechanics-and-us-practice.md) |
 | `2026-12-02` | Java ArrayList vs. LinkedList Performance | Practice Questions | [View Resource](practice/2026-12-02-java-collections-arraylist-vs-linkedlist-performan-practice.md) |
 | `2026-12-02` | Java ArrayList vs. LinkedList Performance | Notes & Interview Tips | [View Resource](notes/2026-12-02-java-collections-arraylist-vs-linkedlist-performan-notes.md) |
 | `2026-12-01` | Java OOP: Polymorphism in Action | Practice Questions | [View Resource](practice/2026-12-01-java-oop-polymorphism-in-action-practice.md) |
