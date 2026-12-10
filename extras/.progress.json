@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-09",
-  "topic": "Spring Boot: Exception Handling with @ControllerAdvice",
-  "slug": "spring-boot-exception-handling-with-controlleradvi",
-  "target": 1,
+  "date": "2026-12-10",
+  "topic": "Spring Boot: Data Validation with @Valid",
+  "slug": "spring-boot-data-validation-with-valid",
+  "target": 4,
   "done": [
     "main"
   ]
