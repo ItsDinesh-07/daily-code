@@ -4,6 +4,7 @@
   "slug": "spring-boot-data-validation-with-valid",
   "target": 4,
   "done": [
-    "main"
+    "main",
+    "tests"
   ]
 }
