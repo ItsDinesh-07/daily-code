@@ -4,6 +4,7 @@
   "slug": "spring-boot-configuration-properties-with-configur",
   "target": 4,
   "done": [
-    "main"
+    "main",
+    "tests"
   ]
 }

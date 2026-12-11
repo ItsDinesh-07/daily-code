@@ -32,7 +32,7 @@
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
-| `2026-12-11` | Spring Boot @ConfigurationProperties Example | [View Code Snippet](daily/2026-12-11-spring-boot-configuration-properties-with-configur.md) |
+| `2026-12-11` | Spring Boot @ConfigurationProperties Example | [Code](daily/2026-12-11-spring-boot-configuration-properties-with-configur.md) · [Practice](extras/practice/2026-12-11-spring-boot-configuration-properties-with-configur-practice.md) |
 | `2026-12-10` | Spring Boot Data Validation with @Valid | [Code](daily/2026-12-10-spring-boot-data-validation-with-valid.md) · [Practice](extras/practice/2026-12-10-spring-boot-data-validation-with-valid-practice.md) · [Notes](extras/notes/2026-12-10-spring-boot-data-validation-with-valid-notes.md) |
 | `2026-12-09` | Spring Boot Exception Handling with @ControllerAdvice | [View Code Snippet](daily/2026-12-09-spring-boot-exception-handling-with-controlleradvi.md) |
 | `2026-12-08` | Spring Boot Service Layer Pattern | [Code](daily/2026-12-08-spring-boot-service-layer-and-business-logic-separ.md) · [Practice](extras/practice/2026-12-08-spring-boot-service-layer-and-business-logic-separ-practice.md) · [Notes](extras/notes/2026-12-08-spring-boot-service-layer-and-business-logic-separ-notes.md) |
