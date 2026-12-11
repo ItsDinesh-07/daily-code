@@ -4,6 +4,8 @@
 
 | Date | Topic | Resource | Link |
 | :--- | :--- | :--- | :--- |
+| `2026-12-11` | Spring Boot @ConfigurationProperties Example | Practice Questions | [View Resource](practice/2026-12-11-spring-boot-configuration-properties-with-configur-practice.md) |
+| `2026-12-11` | Spring Boot @ConfigurationProperties Example | Notes & Interview Tips | [View Resource](notes/2026-12-11-spring-boot-configuration-properties-with-configur-notes.md) |
 | `2026-12-10` | Spring Boot Data Validation with @Valid | Practice Questions | [View Resource](practice/2026-12-10-spring-boot-data-validation-with-valid-practice.md) |
 | `2026-12-10` | Spring Boot Data Validation with @Valid | Notes & Interview Tips | [View Resource](notes/2026-12-10-spring-boot-data-validation-with-valid-notes.md) |
 | `2026-12-08` | Spring Boot Service Layer Pattern | Practice Questions | [View Resource](practice/2026-12-08-spring-boot-service-layer-and-business-logic-separ-practice.md) |
