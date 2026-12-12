@@ -1,12 +1,9 @@
 {
-  "date": "2026-12-11",
-  "topic": "Spring Boot: Configuration Properties with @ConfigurationProperties",
-  "slug": "spring-boot-configuration-properties-with-configur",
-  "target": 4,
+  "date": "2026-12-12",
+  "topic": "React (Vite): Functional Components and Props",
+  "slug": "react-vite-functional-components-and-props",
+  "target": 1,
   "done": [
-    "main",
-    "tests",
-    "notes",
-    "index"
+    "main"
   ]
 }
