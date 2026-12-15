@@ -26,12 +26,13 @@
 
 ---
 
-## 📚 Daily Code Index (Total: 77)
+## 📚 Daily Code Index (Total: 78)
 
 > 💡 **Companion Practice & Notes:** Check the [📚 Extras Index](extras/INDEX.md) for practice questions and interview tips.
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
+| `2026-12-15` | React Custom Hook for Form Input Handling | [View Code Snippet](daily/2026-12-15-react-vite-custom-hook-for-form-input-handling.md) |
 | `2026-12-14` | Side Effects with the useEffect Hook in React | [Code](daily/2026-12-14-react-vite-side-effects-with-useeffect-hook.md) · [Practice](extras/practice/2026-12-14-react-vite-side-effects-with-useeffect-hook-practice.md) · [Notes](extras/notes/2026-12-14-react-vite-side-effects-with-useeffect-hook-notes.md) |
 | `2026-12-13` | React State Management with useState | [Code](daily/2026-12-13-react-vite-managing-state-with-usestate-hook.md) · [Practice](extras/practice/2026-12-13-react-vite-managing-state-with-usestate-hook-practice.md) |
 | `2026-12-12` | React Functional Components and Props | [View Code Snippet](daily/2026-12-12-react-vite-functional-components-and-props.md) |
