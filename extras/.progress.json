@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-16",
-  "topic": "React (Vite): Component Composition and Children Prop",
-  "slug": "react-vite-component-composition-and-children-prop",
-  "target": 1,
+  "date": "2026-12-17",
+  "topic": "React (Vite): Performance Optimization with useMemo and useCallback",
+  "slug": "react-vite-performance-optimization-with-usememo-a",
+  "target": 2,
   "done": [
     "main"
   ]
