@@ -26,12 +26,13 @@
 
 ---
 
-## 📚 Daily Code Index (Total: 81)
+## 📚 Daily Code Index (Total: 82)
 
 > 💡 **Companion Practice & Notes:** Check the [📚 Extras Index](extras/INDEX.md) for practice questions and interview tips.
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
+| `2026-12-19` | JavaScript Array Methods: map, filter, and reduce | [View Code Snippet](daily/2026-12-19-javascript-array-methods-map-filter-reduce-deep-di.md) |
 | `2026-12-18` | JavaScript: Promises and Async/Await Error Handling | [Code](daily/2026-12-18-javascript-promises-and-async-await-error-handling.md) · [Practice](extras/practice/2026-12-18-javascript-promises-and-async-await-error-handling-practice.md) · [Notes](extras/notes/2026-12-18-javascript-promises-and-async-await-error-handling-notes.md) |
 | `2026-12-17` | Performance Optimization with useMemo and useCallback | [Code](daily/2026-12-17-react-vite-performance-optimization-with-usememo-a.md) · [Practice](extras/practice/2026-12-17-react-vite-performance-optimization-with-usememo-a-practice.md) |
 | `2026-12-16` | React Component Composition with the Children Prop | [View Code Snippet](daily/2026-12-16-react-vite-component-composition-and-children-prop.md) |
