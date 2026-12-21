@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-20",
-  "topic": "JavaScript: Closures and Lexical Scope",
-  "slug": "javascript-closures-and-lexical-scope",
+  "date": "2026-12-21",
+  "topic": "JavaScript: ES6 Modules and Exports",
+  "slug": "javascript-es6-modules-and-exports",
   "target": 1,
   "done": [
     "main"
