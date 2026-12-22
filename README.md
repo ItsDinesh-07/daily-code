@@ -26,12 +26,13 @@
 
 ---
 
-## 📚 Daily Code Index (Total: 84)
+## 📚 Daily Code Index (Total: 85)
 
 > 💡 **Companion Practice & Notes:** Check the [📚 Extras Index](extras/INDEX.md) for practice questions and interview tips.
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
+| `2026-12-22` | JavaScript Event Delegation | [View Code Snippet](daily/2026-12-22-javascript-event-delegation-pattern.md) |
 | `2026-12-21` | JavaScript: ES6 Modules and Exports | [View Code Snippet](daily/2026-12-21-javascript-es6-modules-and-exports.md) |
 | `2026-12-20` | JavaScript: Closures and Lexical Scope | [View Code Snippet](daily/2026-12-20-javascript-closures-and-lexical-scope.md) |
 | `2026-12-19` | JavaScript Array Methods: map, filter, and reduce | [View Code Snippet](daily/2026-12-19-javascript-array-methods-map-filter-reduce-deep-di.md) |
