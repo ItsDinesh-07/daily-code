@@ -26,12 +26,13 @@
 
 ---
 
-## 📚 Daily Code Index (Total: 85)
+## 📚 Daily Code Index (Total: 86)
 
 > 💡 **Companion Practice & Notes:** Check the [📚 Extras Index](extras/INDEX.md) for practice questions and interview tips.
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
+| `2026-12-23` | Debouncing and Throttling in JavaScript | [View Code Snippet](daily/2026-12-23-javascript-debouncing-and-throttling-functions.md) |
 | `2026-12-22` | JavaScript Event Delegation | [View Code Snippet](daily/2026-12-22-javascript-event-delegation-pattern.md) |
 | `2026-12-21` | JavaScript: ES6 Modules and Exports | [View Code Snippet](daily/2026-12-21-javascript-es6-modules-and-exports.md) |
 | `2026-12-20` | JavaScript: Closures and Lexical Scope | [View Code Snippet](daily/2026-12-20-javascript-closures-and-lexical-scope.md) |
