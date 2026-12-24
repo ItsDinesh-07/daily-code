@@ -1,11 +1,9 @@
 {
-  "date": "2026-12-23",
-  "topic": "JavaScript: Debouncing and Throttling Functions",
-  "slug": "javascript-debouncing-and-throttling-functions",
-  "target": 3,
+  "date": "2026-12-24",
+  "topic": "PHP PDO: Secure Database Connection",
+  "slug": "php-pdo-secure-database-connection",
+  "target": 4,
   "done": [
-    "main",
-    "tests",
-    "notes"
+    "main"
   ]
 }

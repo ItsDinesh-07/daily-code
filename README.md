@@ -26,12 +26,13 @@
 
 ---
 
-## 📚 Daily Code Index (Total: 86)
+## 📚 Daily Code Index (Total: 87)
 
 > 💡 **Companion Practice & Notes:** Check the [📚 Extras Index](extras/INDEX.md) for practice questions and interview tips.
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
+| `2026-12-24` | Secure PHP PDO Database Connection | [View Code Snippet](daily/2026-12-24-php-pdo-secure-database-connection.md) |
 | `2026-12-23` | Debouncing and Throttling in JavaScript | [Code](daily/2026-12-23-javascript-debouncing-and-throttling-functions.md) · [Practice](extras/practice/2026-12-23-javascript-debouncing-and-throttling-functions-practice.md) · [Notes](extras/notes/2026-12-23-javascript-debouncing-and-throttling-functions-notes.md) |
 | `2026-12-22` | JavaScript Event Delegation | [View Code Snippet](daily/2026-12-22-javascript-event-delegation-pattern.md) |
 | `2026-12-21` | JavaScript: ES6 Modules and Exports | [View Code Snippet](daily/2026-12-21-javascript-es6-modules-and-exports.md) |
