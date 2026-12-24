@@ -4,6 +4,17 @@
 
 | Date | Topic | Resource | Link |
 | :--- | :--- | :--- | :--- |
+| `2026-12-24` | Secure PHP PDO Database Connection | Practice Questions | [View Resource](practice/2026-12-24-php-pdo-secure-database-connection-practice.md) |
+| `2026-12-24` | Secure PHP PDO Database Connection | Notes & Interview Tips | [View Resource](notes/2026-12-24-php-pdo-secure-database-connection-notes.md) |
+| `2026-12-23` | Debouncing and Throttling in JavaScript | Practice Questions | [View Resource](practice/2026-12-23-javascript-debouncing-and-throttling-functions-practice.md) |
+| `2026-12-23` | Debouncing and Throttling in JavaScript | Notes & Interview Tips | [View Resource](notes/2026-12-23-javascript-debouncing-and-throttling-functions-notes.md) |
+| `2026-12-18` | JavaScript: Promises and Async/Await Error Handling | Practice Questions | [View Resource](practice/2026-12-18-javascript-promises-and-async-await-error-handling-practice.md) |
+| `2026-12-18` | JavaScript: Promises and Async/Await Error Handling | Notes & Interview Tips | [View Resource](notes/2026-12-18-javascript-promises-and-async-await-error-handling-notes.md) |
+| `2026-12-17` | Performance Optimization with useMemo and useCallback | Practice Questions | [View Resource](practice/2026-12-17-react-vite-performance-optimization-with-usememo-a-practice.md) |
+| `2026-12-15` | React Custom Hook for Form Input Handling | Practice Questions | [View Resource](practice/2026-12-15-react-vite-custom-hook-for-form-input-handling-practice.md) |
+| `2026-12-14` | Side Effects with the useEffect Hook in React | Practice Questions | [View Resource](practice/2026-12-14-react-vite-side-effects-with-useeffect-hook-practice.md) |
+| `2026-12-14` | Side Effects with the useEffect Hook in React | Notes & Interview Tips | [View Resource](notes/2026-12-14-react-vite-side-effects-with-useeffect-hook-notes.md) |
+| `2026-12-13` | React State Management with useState | Practice Questions | [View Resource](practice/2026-12-13-react-vite-managing-state-with-usestate-hook-practice.md) |
 | `2026-12-11` | Spring Boot @ConfigurationProperties Example | Practice Questions | [View Resource](practice/2026-12-11-spring-boot-configuration-properties-with-configur-practice.md) |
 | `2026-12-11` | Spring Boot @ConfigurationProperties Example | Notes & Interview Tips | [View Resource](notes/2026-12-11-spring-boot-configuration-properties-with-configur-notes.md) |
 | `2026-12-10` | Spring Boot Data Validation with @Valid | Practice Questions | [View Resource](practice/2026-12-10-spring-boot-data-validation-with-valid-practice.md) |
