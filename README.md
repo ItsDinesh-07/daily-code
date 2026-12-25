@@ -26,12 +26,13 @@
 
 ---
 
-## 📚 Daily Code Index (Total: 87)
+## 📚 Daily Code Index (Total: 88)
 
 > 💡 **Companion Practice & Notes:** Check the [📚 Extras Index](extras/INDEX.md) for practice questions and interview tips.
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
+| `2026-12-25` | PHP PDO: Prepared Statements for Preventing SQL Injection | [View Code Snippet](daily/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj.md) |
 | `2026-12-24` | Secure PHP PDO Database Connection | [Code](daily/2026-12-24-php-pdo-secure-database-connection.md) · [Practice](extras/practice/2026-12-24-php-pdo-secure-database-connection-practice.md) · [Notes](extras/notes/2026-12-24-php-pdo-secure-database-connection-notes.md) |
 | `2026-12-23` | Debouncing and Throttling in JavaScript | [Code](daily/2026-12-23-javascript-debouncing-and-throttling-functions.md) · [Practice](extras/practice/2026-12-23-javascript-debouncing-and-throttling-functions-practice.md) · [Notes](extras/notes/2026-12-23-javascript-debouncing-and-throttling-functions-notes.md) |
 | `2026-12-22` | JavaScript Event Delegation | [View Code Snippet](daily/2026-12-22-javascript-event-delegation-pattern.md) |
