@@ -26,12 +26,13 @@
 
 ---
 
-## 📚 Daily Code Index (Total: 88)
+## 📚 Daily Code Index (Total: 89)
 
 > 💡 **Companion Practice & Notes:** Check the [📚 Extras Index](extras/INDEX.md) for practice questions and interview tips.
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
+| `2026-12-26` | PHP PDO: Executing SELECT Queries and Fetching Data | [View Code Snippet](daily/2026-12-26-php-pdo-executing-select-queries-and-fetching-data.md) |
 | `2026-12-25` | PHP PDO: Prepared Statements for Preventing SQL Injection | [Code](daily/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj.md) · [Practice](extras/practice/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj-practice.md) · [Notes](extras/notes/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj-notes.md) |
 | `2026-12-24` | Secure PHP PDO Database Connection | [Code](daily/2026-12-24-php-pdo-secure-database-connection.md) · [Practice](extras/practice/2026-12-24-php-pdo-secure-database-connection-practice.md) · [Notes](extras/notes/2026-12-24-php-pdo-secure-database-connection-notes.md) |
 | `2026-12-23` | Debouncing and Throttling in JavaScript | [Code](daily/2026-12-23-javascript-debouncing-and-throttling-functions.md) · [Practice](extras/practice/2026-12-23-javascript-debouncing-and-throttling-functions-practice.md) · [Notes](extras/notes/2026-12-23-javascript-debouncing-and-throttling-functions-notes.md) |
