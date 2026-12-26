@@ -4,6 +4,8 @@
 
 | Date | Topic | Resource | Link |
 | :--- | :--- | :--- | :--- |
+| `2026-12-26` | PHP PDO: Executing SELECT Queries and Fetching Data | Practice Questions | [View Resource](practice/2026-12-26-php-pdo-executing-select-queries-and-fetching-data-practice.md) |
+| `2026-12-26` | PHP PDO: Executing SELECT Queries and Fetching Data | Notes & Interview Tips | [View Resource](notes/2026-12-26-php-pdo-executing-select-queries-and-fetching-data-notes.md) |
 | `2026-12-25` | PHP PDO: Prepared Statements for Preventing SQL Injection | Practice Questions | [View Resource](practice/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj-practice.md) |
 | `2026-12-25` | PHP PDO: Prepared Statements for Preventing SQL Injection | Notes & Interview Tips | [View Resource](notes/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj-notes.md) |
 | `2026-12-24` | Secure PHP PDO Database Connection | Practice Questions | [View Resource](practice/2026-12-24-php-pdo-secure-database-connection-practice.md) |
