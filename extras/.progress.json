@@ -4,6 +4,7 @@
   "slug": "php-pdo-executing-select-queries-and-fetching-data",
   "target": 4,
   "done": [
-    "main"
+    "main",
+    "tests"
   ]
 }
