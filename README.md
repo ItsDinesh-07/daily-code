@@ -32,7 +32,7 @@
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
-| `2026-12-26` | PHP PDO: Executing SELECT Queries and Fetching Data | [Code](daily/2026-12-26-php-pdo-executing-select-queries-and-fetching-data.md) · [Practice](extras/practice/2026-12-26-php-pdo-executing-select-queries-and-fetching-data-practice.md) |
+| `2026-12-26` | PHP PDO: Executing SELECT Queries and Fetching Data | [Code](daily/2026-12-26-php-pdo-executing-select-queries-and-fetching-data.md) · [Practice](extras/practice/2026-12-26-php-pdo-executing-select-queries-and-fetching-data-practice.md) · [Notes](extras/notes/2026-12-26-php-pdo-executing-select-queries-and-fetching-data-notes.md) |
 | `2026-12-25` | PHP PDO: Prepared Statements for Preventing SQL Injection | [Code](daily/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj.md) · [Practice](extras/practice/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj-practice.md) · [Notes](extras/notes/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj-notes.md) |
 | `2026-12-24` | Secure PHP PDO Database Connection | [Code](daily/2026-12-24-php-pdo-secure-database-connection.md) · [Practice](extras/practice/2026-12-24-php-pdo-secure-database-connection-practice.md) · [Notes](extras/notes/2026-12-24-php-pdo-secure-database-connection-notes.md) |
 | `2026-12-23` | Debouncing and Throttling in JavaScript | [Code](daily/2026-12-23-javascript-debouncing-and-throttling-functions.md) · [Practice](extras/practice/2026-12-23-javascript-debouncing-and-throttling-functions-practice.md) · [Notes](extras/notes/2026-12-23-javascript-debouncing-and-throttling-functions-notes.md) |
