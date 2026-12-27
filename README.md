@@ -26,12 +26,13 @@
 
 ---
 
-## 📚 Daily Code Index (Total: 89)
+## 📚 Daily Code Index (Total: 90)
 
 > 💡 **Companion Practice & Notes:** Check the [📚 Extras Index](extras/INDEX.md) for practice questions and interview tips.
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
+| `2026-12-27` | PHP PDO Database Transactions | [View Code Snippet](daily/2026-12-27-php-pdo-database-transactions-with-commit-and-roll.md) |
 | `2026-12-26` | PHP PDO: Executing SELECT Queries and Fetching Data | [Code](daily/2026-12-26-php-pdo-executing-select-queries-and-fetching-data.md) · [Practice](extras/practice/2026-12-26-php-pdo-executing-select-queries-and-fetching-data-practice.md) · [Notes](extras/notes/2026-12-26-php-pdo-executing-select-queries-and-fetching-data-notes.md) |
 | `2026-12-25` | PHP PDO: Prepared Statements for Preventing SQL Injection | [Code](daily/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj.md) · [Practice](extras/practice/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj-practice.md) · [Notes](extras/notes/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj-notes.md) |
 | `2026-12-24` | Secure PHP PDO Database Connection | [Code](daily/2026-12-24-php-pdo-secure-database-connection.md) · [Practice](extras/practice/2026-12-24-php-pdo-secure-database-connection-practice.md) · [Notes](extras/notes/2026-12-24-php-pdo-secure-database-connection-notes.md) |
