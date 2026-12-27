@@ -4,6 +4,7 @@
   "slug": "php-pdo-database-transactions-with-commit-and-roll",
   "target": 2,
   "done": [
-    "main"
+    "main",
+    "tests"
   ]
 }
