@@ -4,6 +4,7 @@
   "slug": "php-pdo-inserting-records-and-getting-last-insert-",
   "target": 3,
   "done": [
-    "main"
+    "main",
+    "tests"
   ]
 }
