@@ -32,7 +32,7 @@
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
-| `2026-12-28` | PHP PDO: Inserting Records and Last Insert ID | [Code](daily/2026-12-28-php-pdo-inserting-records-and-getting-last-insert-.md) · [Practice](extras/practice/2026-12-28-php-pdo-inserting-records-and-getting-last-insert--practice.md) |
+| `2026-12-28` | PHP PDO: Inserting Records and Last Insert ID | [Code](daily/2026-12-28-php-pdo-inserting-records-and-getting-last-insert-.md) · [Practice](extras/practice/2026-12-28-php-pdo-inserting-records-and-getting-last-insert--practice.md) · [Notes](extras/notes/2026-12-28-php-pdo-inserting-records-and-getting-last-insert--notes.md) |
 | `2026-12-27` | PHP PDO Database Transactions | [Code](daily/2026-12-27-php-pdo-database-transactions-with-commit-and-roll.md) · [Practice](extras/practice/2026-12-27-php-pdo-database-transactions-with-commit-and-roll-practice.md) |
 | `2026-12-26` | PHP PDO: Executing SELECT Queries and Fetching Data | [Code](daily/2026-12-26-php-pdo-executing-select-queries-and-fetching-data.md) · [Practice](extras/practice/2026-12-26-php-pdo-executing-select-queries-and-fetching-data-practice.md) · [Notes](extras/notes/2026-12-26-php-pdo-executing-select-queries-and-fetching-data-notes.md) |
 | `2026-12-25` | PHP PDO: Prepared Statements for Preventing SQL Injection | [Code](daily/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj.md) · [Practice](extras/practice/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj-practice.md) · [Notes](extras/notes/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj-notes.md) |
