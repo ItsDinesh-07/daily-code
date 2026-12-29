@@ -1,11 +1,9 @@
 {
-  "date": "2026-12-28",
-  "topic": "PHP PDO: Inserting Records and Getting Last Insert ID",
-  "slug": "php-pdo-inserting-records-and-getting-last-insert-",
-  "target": 3,
+  "date": "2026-12-29",
+  "topic": "PHP PDO: Updating and Deleting Records Safely",
+  "slug": "php-pdo-updating-and-deleting-records-safely",
+  "target": 4,
   "done": [
-    "main",
-    "tests",
-    "notes"
+    "main"
   ]
 }
