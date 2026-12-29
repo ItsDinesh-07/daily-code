@@ -4,6 +4,11 @@
 
 | Date | Topic | Resource | Link |
 | :--- | :--- | :--- | :--- |
+| `2026-12-29` | PHP PDO: Updating and Deleting Records Safely | Practice Questions | [View Resource](practice/2026-12-29-php-pdo-updating-and-deleting-records-safely-practice.md) |
+| `2026-12-29` | PHP PDO: Updating and Deleting Records Safely | Notes & Interview Tips | [View Resource](notes/2026-12-29-php-pdo-updating-and-deleting-records-safely-notes.md) |
+| `2026-12-28` | PHP PDO: Inserting Records and Last Insert ID | Practice Questions | [View Resource](practice/2026-12-28-php-pdo-inserting-records-and-getting-last-insert--practice.md) |
+| `2026-12-28` | PHP PDO: Inserting Records and Last Insert ID | Notes & Interview Tips | [View Resource](notes/2026-12-28-php-pdo-inserting-records-and-getting-last-insert--notes.md) |
+| `2026-12-27` | PHP PDO Database Transactions | Practice Questions | [View Resource](practice/2026-12-27-php-pdo-database-transactions-with-commit-and-roll-practice.md) |
 | `2026-12-26` | PHP PDO: Executing SELECT Queries and Fetching Data | Practice Questions | [View Resource](practice/2026-12-26-php-pdo-executing-select-queries-and-fetching-data-practice.md) |
 | `2026-12-26` | PHP PDO: Executing SELECT Queries and Fetching Data | Notes & Interview Tips | [View Resource](notes/2026-12-26-php-pdo-executing-select-queries-and-fetching-data-notes.md) |
 | `2026-12-25` | PHP PDO: Prepared Statements for Preventing SQL Injection | Practice Questions | [View Resource](practice/2026-12-25-php-pdo-prepared-statements-for-preventing-sql-inj-practice.md) |
