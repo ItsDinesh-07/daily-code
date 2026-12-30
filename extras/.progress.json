@@ -1,12 +1,9 @@
 {
-  "date": "2026-12-29",
-  "topic": "PHP PDO: Updating and Deleting Records Safely",
-  "slug": "php-pdo-updating-and-deleting-records-safely",
-  "target": 4,
+  "date": "2026-12-30",
+  "topic": "Firebase: Firestore CRUD Operations in JavaScript",
+  "slug": "firebase-firestore-crud-operations-in-javascript",
+  "target": 3,
   "done": [
-    "main",
-    "tests",
-    "notes",
-    "index"
+    "main"
   ]
 }
