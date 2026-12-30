@@ -32,7 +32,7 @@
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
-| `2026-12-30` | Firebase Firestore CRUD Operations | [Code](daily/2026-12-30-firebase-firestore-crud-operations-in-javascript.md) · [Practice](extras/practice/2026-12-30-firebase-firestore-crud-operations-in-javascript-practice.md) |
+| `2026-12-30` | Firebase Firestore CRUD Operations | [Code](daily/2026-12-30-firebase-firestore-crud-operations-in-javascript.md) · [Practice](extras/practice/2026-12-30-firebase-firestore-crud-operations-in-javascript-practice.md) · [Notes](extras/notes/2026-12-30-firebase-firestore-crud-operations-in-javascript-notes.md) |
 | `2026-12-29` | PHP PDO: Updating and Deleting Records Safely | [Code](daily/2026-12-29-php-pdo-updating-and-deleting-records-safely.md) · [Practice](extras/practice/2026-12-29-php-pdo-updating-and-deleting-records-safely-practice.md) · [Notes](extras/notes/2026-12-29-php-pdo-updating-and-deleting-records-safely-notes.md) |
 | `2026-12-28` | PHP PDO: Inserting Records and Last Insert ID | [Code](daily/2026-12-28-php-pdo-inserting-records-and-getting-last-insert-.md) · [Practice](extras/practice/2026-12-28-php-pdo-inserting-records-and-getting-last-insert--practice.md) · [Notes](extras/notes/2026-12-28-php-pdo-inserting-records-and-getting-last-insert--notes.md) |
 | `2026-12-27` | PHP PDO Database Transactions | [Code](daily/2026-12-27-php-pdo-database-transactions-with-commit-and-roll.md) · [Practice](extras/practice/2026-12-27-php-pdo-database-transactions-with-commit-and-roll-practice.md) |
