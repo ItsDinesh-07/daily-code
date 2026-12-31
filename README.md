@@ -26,12 +26,13 @@
 
 ---
 
-## 📚 Daily Code Index (Total: 93)
+## 📚 Daily Code Index (Total: 94)
 
 > 💡 **Companion Practice & Notes:** Check the [📚 Extras Index](extras/INDEX.md) for practice questions and interview tips.
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
+| `2026-12-31` | Firebase Email and Password Authentication | [View Code Snippet](daily/2026-12-31-firebase-authentication-with-email-and-password.md) |
 | `2026-12-30` | Firebase Firestore CRUD Operations | [Code](daily/2026-12-30-firebase-firestore-crud-operations-in-javascript.md) · [Practice](extras/practice/2026-12-30-firebase-firestore-crud-operations-in-javascript-practice.md) · [Notes](extras/notes/2026-12-30-firebase-firestore-crud-operations-in-javascript-notes.md) |
 | `2026-12-29` | PHP PDO: Updating and Deleting Records Safely | [Code](daily/2026-12-29-php-pdo-updating-and-deleting-records-safely.md) · [Practice](extras/practice/2026-12-29-php-pdo-updating-and-deleting-records-safely-practice.md) · [Notes](extras/notes/2026-12-29-php-pdo-updating-and-deleting-records-safely-notes.md) |
 | `2026-12-28` | PHP PDO: Inserting Records and Last Insert ID | [Code](daily/2026-12-28-php-pdo-inserting-records-and-getting-last-insert-.md) · [Practice](extras/practice/2026-12-28-php-pdo-inserting-records-and-getting-last-insert--practice.md) · [Notes](extras/notes/2026-12-28-php-pdo-inserting-records-and-getting-last-insert--notes.md) |
