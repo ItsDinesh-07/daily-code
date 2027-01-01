@@ -26,12 +26,13 @@
 
 ---
 
-## 📚 Daily Code Index (Total: 94)
+## 📚 Daily Code Index (Total: 95)
 
 > 💡 **Companion Practice & Notes:** Check the [📚 Extras Index](extras/INDEX.md) for practice questions and interview tips.
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
+| `2027-01-01` | Firebase Realtime Database Listener Subscription | [View Code Snippet](daily/2027-01-01-firebase-realtime-database-listener-subscriptions.md) |
 | `2026-12-31` | Firebase Email and Password Authentication | [Code](daily/2026-12-31-firebase-authentication-with-email-and-password.md) · [Practice](extras/practice/2026-12-31-firebase-authentication-with-email-and-password-practice.md) |
 | `2026-12-30` | Firebase Firestore CRUD Operations | [Code](daily/2026-12-30-firebase-firestore-crud-operations-in-javascript.md) · [Practice](extras/practice/2026-12-30-firebase-firestore-crud-operations-in-javascript-practice.md) · [Notes](extras/notes/2026-12-30-firebase-firestore-crud-operations-in-javascript-notes.md) |
 | `2026-12-29` | PHP PDO: Updating and Deleting Records Safely | [Code](daily/2026-12-29-php-pdo-updating-and-deleting-records-safely.md) · [Practice](extras/practice/2026-12-29-php-pdo-updating-and-deleting-records-safely-practice.md) · [Notes](extras/notes/2026-12-29-php-pdo-updating-and-deleting-records-safely-notes.md) |
