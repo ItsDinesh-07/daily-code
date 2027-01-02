@@ -32,7 +32,7 @@
 
 | Date | Topic | Link |
 | :--- | :--- | :--- |
-| `2027-01-02` | Firebase Firestore Querying and Filtering | [Code](daily/2027-01-02-firebase-firestore-querying-and-filtering.md) · [Practice](extras/practice/2027-01-02-firebase-firestore-querying-and-filtering-practice.md) |
+| `2027-01-02` | Firebase Firestore Querying and Filtering | [Code](daily/2027-01-02-firebase-firestore-querying-and-filtering.md) · [Practice](extras/practice/2027-01-02-firebase-firestore-querying-and-filtering-practice.md) · [Notes](extras/notes/2027-01-02-firebase-firestore-querying-and-filtering-notes.md) |
 | `2027-01-01` | Firebase Realtime Database Listener Subscription | [Code](daily/2027-01-01-firebase-realtime-database-listener-subscriptions.md) · [Practice](extras/practice/2027-01-01-firebase-realtime-database-listener-subscriptions-practice.md) · [Notes](extras/notes/2027-01-01-firebase-realtime-database-listener-subscriptions-notes.md) |
 | `2026-12-31` | Firebase Email and Password Authentication | [Code](daily/2026-12-31-firebase-authentication-with-email-and-password.md) · [Practice](extras/practice/2026-12-31-firebase-authentication-with-email-and-password-practice.md) |
 | `2026-12-30` | Firebase Firestore CRUD Operations | [Code](daily/2026-12-30-firebase-firestore-crud-operations-in-javascript.md) · [Practice](extras/practice/2026-12-30-firebase-firestore-crud-operations-in-javascript-practice.md) · [Notes](extras/notes/2026-12-30-firebase-firestore-crud-operations-in-javascript-notes.md) |
