@@ -4,6 +4,7 @@
   "slug": "firebase-firestore-querying-and-filtering",
   "target": 3,
   "done": [
-    "main"
+    "main",
+    "tests"
   ]
 }
